@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="port.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <title>Portfolio</title>
+
+    <style>
+        /* CSS customizado para corrigir o tamanho gigante e ajustar a exibição */
+        .cabecalho {
+            background-color: white;
+            
+        }
+
+        .header {
+            height: 200px;
+        }
+
+        body {
+            background-color: #032242;
+        }
+
+        /* Corrigindo a navbar para sumir com o fundo preto padrão caso use classes escuras */
+        .navbar-nav .nav-link {
+            color: #070787 !important;
+            font-weight: bold;
+        }
+
+        .navbar-nav .nav-link.active {
+            color: #3493c6 !important;
+        }
+
+        h1 {
+            color: #0056b3;
+            font-weight: 500;
+        }
+
+        /* --- CONFIGURAÇÃO DO TAMANHO DO CARROSSEL --- */
+        .swiper-container-wrapper {
+            margin: 40px auto;
+            position: relative;
+        }
+
+        .swiper {
+            width: 100%;
+            height: auto;
+            padding-bottom: 50px;
+            /* Espaço para os pontinhos de paginação não cobrirem a imagem */
+            overflow: visible
+                /* Permite ver as imagens que estão "atrás" nas laterais */
+        }
+
+        .swiper-slide {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: transparent;
+            border-radius: 18px;
+        }
+
+        /* Define as dimensões exatas e a estética do card/imagem */
+        .swiper-slide img {
+            width: 100%;
+            /* Largura controlada idêntica ao mockup */
+            height: 400px;
+            /* Altura proporcional para simular o celular/folha */
+            object-fit: contain;
+            /* Impede a imagem de distorcer ou cortar */
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Estilização personalizada das setas do Swiper */
+        .swiper-button-next,
+        .swiper-button-prev {
+            color: #99caff;
+            top: 45%;
+        }
+
+        /* Afasta as setas para fora do card para não atrapalhar o clique */
+        .swiper-button-next {
+            right: -60px;
+        }
+
+        .swiper-button-prev {
+            left: -60px;
+        }
+
+        /* Estilização dos pontinhos */
+        .swiper-pagination-bullet-active {
+            background: #007bff !important;
+        }
+
+        /* Estilo do botão voltar */
+        .button-voltar {
+            border: 1px solid #64a7ff;
+            color: #64a7ff;
+            background: transparent;
+            padding: 8px 30px;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            font-weight: bold;
+            transition: 0.3s;
+            position: relative;
+        }
+
+        .button-voltar:hover {
+            background: #993399;
+            color: white;
+        }
+
+        .ul {
+            font-weight: 600;
+            color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid header">
+        <div class="row">
+            <div class="col-12 p-3 cabecalho">
+                <nav class="navbar navbar-expand-lg">
+                    <div class="container-fluid">
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNav">
+                            <ul class="navbar-nav ul">
+                                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                                <li class="nav-item"><a class="nav-link active" href="portifolio.html">Portfólio</a>
+                                </li>
+                                <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+
+        <h1 class="text-center mt-3">Portfólio</h1>
+
+        <div class="swiper-container-wrapper">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="./img/img1.jpg" alt="Imagem 1"></div>
+                    <div class="swiper-slide"><img src="./img/img2.jpg" alt="Imagem 2"></div>
+                    <div class="swiper-slide"><img src="./img/img3.jpg" alt="Imagem 3"></div>
+                    <div class="swiper-slide"><img src="./img/img4.jpg" alt="Imagem 4"></div>
+                    <div class="swiper-slide"><img src="./img/img5.jpg" alt="Imagem 5"></div>
+                    <div class="swiper-slide"><img src="./img/img6.jpg" alt="Imagem 6"></div>
+                    <div class="swiper-slide"><img src="./img/img7.jpg" alt="Imagem 7"></div>
+                    <div class="swiper-slide"><img src="./img/img8.jpg" alt="Imagem 8"></div>
+                    <div class="swiper-slide"><img src="./img/img9.png" alt="Imagem 9"></div>
+                    <div class="swiper-slide"><img src="./img/img10.jpg" alt="Imagem 10"></div>
+
+                    <!-- <div class="swiper-slide"><img src="./img/img5.png" alt="Imagem 5"></div>
+                    <div class="swiper-slide"><img src="./img/img6.png" alt="Imagem 6"></div> -->
+                </div>
+
+                <div class="swiper-pagination"></div>
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+
+        <div class="mt-2 text-center">
+            <button onclick="window.location.href='perfil.html'" class="btn button-voltar">
+                Voltar
+            </button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/dist/bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        const swiper = new Swiper('.mySwiper', {
+            effect: 'cards',
+            grabCursor: true,
+            loop: true,
+            perSlideRotate: 8,       // Controla a rotação das cartas que ficam atrás
+            perSlideOffset: 14,      // Controlas o espaçamento lateral das cartas escondidas
+            cardsEffect: {
+                slideShadows: false, // Desative se preferir que as cartas de trás não fiquem excessivamente escuras
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+        });
+    </script>
+</body>
+
+</html>
